@@ -1,0 +1,6 @@
+{
+  "name": "FORENSICQUERY — Intelligence Across Evidence",
+  "description": "AI-powered forensic document intelligence platform for cross-evidence retrieval, source-grounded question answering, contradiction analysis, and relationship mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
